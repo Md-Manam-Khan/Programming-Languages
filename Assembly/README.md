@@ -69,15 +69,7 @@ Read and run the files in roughly this order:
 5. Change the input values and test boundary cases.
 6. Try rewriting the program without looking at the original.
 
-## Contributing
-
-If you add a program, include:
-- A descriptive filename
-- A short header comment explaining what it teaches
-- Comments for non-obvious register usage
-- The target architecture and assembler syntax
-- Any input assumptions or overflow limitations
-
 ---
+
 
 Part of the [Programming-Languages](../README.md) repository.
