@@ -1,84 +1,91 @@
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="80" align="right" />
+# Java Programming
 
-# Java
+A growing collection of **93 standalone Java examples**, arranged to progress from core syntax into object-oriented programming, collections, generics, functional programming, concurrency, file handling, networking, databases, and modern Java language features.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Focus](https://img.shields.io/badge/focus-OOP%20%2F%20Android--oriented-blue)
+![Examples](https://img.shields.io/badge/examples-93-blue)
 ![Status](https://img.shields.io/badge/status-ongoing-yellow)
 
-Java is this repository's home for object-oriented programming taken seriously — where OOP isn't an optional style but the way the language is built. Since Android development runs on the same OOP backbone, this folder is deliberately shaped to double as a runway toward that: every concept here is one Android will eventually lean on directly.
+## What this folder covers
 
----
+The current collection includes:
 
-## 📌 What This Folder Covers
+- Java syntax, variables, input/output, conditions, and loops
+- Arrays, strings, methods, and method overloading
+- Classes, objects, constructors, encapsulation, and static members
+- Inheritance, overriding, polymorphism, abstract classes, and interfaces
+- Nested classes, anonymous classes, and enums
+- Exception handling and custom exceptions
+- Collections, iterators, comparators, and generics
+- Lambda expressions, functional interfaces, method references, and streams
+- File I/O and serialization
+- Threads, synchronization, and `ExecutorService`
+- Common design patterns and callback-style interfaces
+- Modern Java features, reflection, and annotations
+- Regular expressions and date/time APIs
+- Networking, HTTP clients, and JDBC
+- The `Path`/`Files` API, NIO buffers, and channels
 
-Starting point: syntax, I/O, and the small stuff Java does differently from C. From there, the path moves into OOP proper and the pieces that matter most once Android enters the picture:
+These are Java learning examples. The folder does not currently contain an Android application or a complete backend application.
 
-- Core syntax, variables, input and output
-- Control flow and loops in Java's style
-- Arrays and String handling
-- Methods, parameters, and overloading
-- Classes, objects, and constructors
-- Encapsulation, access modifiers, and the `this` keyword
-- Static members and class-level behaviour
-- Inheritance, `super`, and method overriding
-- Polymorphism, abstract classes, and interfaces
-- Anonymous classes (the pattern behind most Android listeners)
-- Exception handling, including custom exceptions
-- Core collections: `ArrayList`, `HashMap`, and working with groups of objects
-- Enums and generics basics
+## File order and naming
 
-Nothing here is Android-specific code — no SDK, no XML layouts. It's the OOP foundation that makes Android code readable once you get there, built the same disciplined way the C folder builds fundamentals.
-
----
-
-## 🧭 How This Folder Is Organised
-
-Files are **not** numbered — they're prefixed with a lowercase four-letter sequence, incrementing like a counter: `aaaa`, `aaab`, `aaac`, `aaad`, and so on. That sequence is the learning order, exactly the same role the `000`–`215` numbers play in the C folder — read from `aaaa` upward and each file assumes only what came before it.
+The files use a four-letter lowercase prefix that progresses alphabetically:
 
 ```text
 aaaa_...
 aaab_...
 aaac_...
-aaad_...
+...
+aado_...
 ```
 
-The filename after the prefix describes the concept in PascalCase, and — because Java requires the public class name to match the filename — that description also becomes the class name inside the file.
+The prefix indicates the **suggested learning order**. Start with `aaaa_FirstJavaCode.java` and move forward to build up the concepts progressively. The descriptive part of each filename identifies the topic.
 
----
+Java also requires a public class name to match its source filename. Keep the filenames unchanged unless you update the corresponding public class name too.
 
-## 🖥️ Running the Code
+## Topic map
 
-You'll need the JDK installed:
+| Prefix range | Main topics |
+|---|---|
+| `aaaa`–`aaam` | First program, variables, I/O, control flow, arrays, strings, methods, and command-line arguments |
+| `aaan`–`aabg` | Classes, objects, constructors, encapsulation, inheritance, polymorphism, interfaces, nested classes, and enums |
+| `aabh`–`aabl` | Exception handling, custom exceptions, and try-with-resources |
+| `aabm`–`aabx` | Collections, iterators, comparators, and generics |
+| `aaby`–`aacc` | Lambda expressions, functional interfaces, method references, and streams |
+| `aacd`–`aack` | File reading/writing, serialization, threads, synchronisation, and executor services |
+| `aacl`–`aado` | Callback patterns, design patterns, `Optional`, modern language features, reflection, annotations, regex, date/time, networking, JDBC, and NIO |
+
+The prefix ranges are a navigation guide; read the individual filenames to see the specific concept covered by each example.
+
+## Requirements and running the examples
+
+Install a Java Development Kit (JDK). Compile and run an individual example from inside this folder:
 
 ```bash
-javac FileName.java
-java FileName
+javac aaaa_FirstJavaCode.java
+java aaaa_FirstJavaCode
 ```
 
-The filename must match the public class name inside it — Java enforces this, and it's one of the first things that catches beginners out.
+The class name passed to `java` does not include the `.java` extension.
+
+**JDK version note:** some later examples use modern language features, including record patterns and pattern matching for `switch`. Use **JDK 21 or newer** to run the complete set of examples without needing preview-feature flags. Earlier examples may work with older JDK versions.
+
+Some networking and JDBC examples may also need environment-specific setup, such as network access or a configured database and JDBC driver. Check the individual source file before running those examples.
+
+## How to study the examples
+
+1. Read the source file and identify the new language feature.
+2. Trace the code and predict the output before running it.
+3. Compile and run the file independently.
+4. Change the example: add another object, input, collection element, or condition.
+5. For OOP examples, identify what each class is responsible for and how objects interact.
+6. For collections, streams, and concurrency, test small cases so the behaviour is easy to observe.
+
+## Learning note
+
+If you already know C or C++, some Java syntax will feel familiar. Focus on the differences in Java's object model, type system, standard library, and runtime rather than simply translating syntax from another language.
 
 ---
 
-## 🎯 How to Get the Most Out of It
-
-- **Think in objects before you write.** Ask what things exist in the problem and what each one knows and does.
-- **Don't fight the verbosity.** Java asks you to be explicit; that explicitness is what makes large programs readable later.
-- **Build the same program twice** — once badly with everything in `main`, once properly with classes. The difference is the lesson.
-- **Pay extra attention to interfaces and anonymous classes.** They look like a minor OOP feature here — they're the backbone of how Android code is written.
-
----
-
-## 💡 A Note for Beginners
-
-If you've done OOP in C++ already, Java will feel familiar but stricter. If this is your first object-oriented language, that strictness is a gift — it won't let you write structurally sloppy code without complaining.
-
----
-
-## 🚧 Status
-
-Early stage — core syntax and I/O are in place, and the folder is actively filling in toward full OOP coverage and the Android-relevant topics listed above.
-
----
-
-[← Back to main repository](../README.md)
+[Back to the repository overview](../README.md)

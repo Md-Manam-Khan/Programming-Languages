@@ -1,79 +1,73 @@
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="80" align="right" />
+# C++ Programming
 
-# C++
+This folder currently contains **10 standalone C++ examples**, with an emphasis on object-oriented programming (OOP). The programs demonstrate how classes, objects, constructors, access control, inheritance, and polymorphism can be used to organise code.
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Focus](https://img.shields.io/badge/focus-OOP%20%26%20CP-blue)
+![Focus](https://img.shields.io/badge/focus-object--oriented%20programming-blue)
 ![Status](https://img.shields.io/badge/status-ongoing-yellow)
 
-Where things get object-oriented. C++ here is used for two purposes: learning object-oriented programming properly, and competitive programming.
+## What this folder covers
 
----
+The current examples introduce concepts including:
 
-## 📌 What This Folder Covers
-
-The programs in this folder move beyond "how do I write logic" into "how do I structure it." Topics include:
-
-- Classes, objects, and how data and behaviour live together
-- Access control — public, private, and why the distinction matters
+- Classes and objects
+- Data members and member functions
+- `public` and `private` access control
 - Constructors and object initialisation
-- Member functions and working on an object's own data
-- Static members shared across all objects of a class
-- Inheritance and building hierarchies of related types
+- Arrays of objects
+- Static class members
+- Inheritance and class hierarchies
 - Virtual functions and runtime polymorphism
-- Arrays of objects and managing collections of them
 
-Alongside these, competitive programming solutions are added as I work through problems.
+The folder is currently focused on OOP practice. Additional C++ topics can be added as the collection grows.
 
----
+## How the files are organised
 
-## 🧭 How This Folder Is Organised
+Unlike the numbered C exercises and prefixed Java examples, the C++ files use descriptive filenames. There is no strict numeric sequence, and most examples can be studied independently.
 
-Files here are named after the concept or problem they demonstrate rather than numbered in a strict sequence. That's deliberate — C++ topics in this folder are more modular than C's, and most can be read on their own.
+For a first pass through the OOP examples, use this conceptual order:
 
-That said, if you're new to OOP, a sensible path is:
+1. Start with simple classes, objects, and member functions.
+2. Study constructors and object initialisation.
+3. Understand `public` and `private` access control.
+4. Explore arrays of objects and static members.
+5. Move on to inheritance and class hierarchies.
+6. Finish with virtual functions and runtime polymorphism.
 
-1. Start with a simple class holding data and one or two functions
-2. Move to constructors and how objects get initialised
-3. Then access control and why `private` exists
-4. Then static members
-5. Then inheritance
-6. Then virtual functions and polymorphism
+Choose the source file whose name matches the concept you want to practise. Some filenames contain spaces, so keep the quotation marks when compiling them from a terminal.
 
-Read in roughly that conceptual order and each idea will make sense before the next one needs it.
+## Requirements and compilation
 
----
+You need a C++ compiler, such as G++ or Clang++.
 
-## 🖥️ Running the Code
-
-You'll need a C++ compiler (G++ is standard):
+On Linux or macOS:
 
 ```bash
-g++ filename.cpp -o program
+g++ "Circle constructor.cpp" -o program
 ./program
 ```
 
-On Windows:
+On Windows (with G++ installed):
 
-```bash
-g++ filename.cpp -o program.exe
-program.exe
+```powershell
+g++ "Circle constructor.cpp" -o program.exe
+.\program.exe
 ```
 
+Compile and run each source file separately. These are independent examples rather than a single multi-file application.
+
+## How to practise
+
+- Draw a simple diagram of each class: its data, methods, and access level.
+- Try accessing a `private` member from outside the class and understand the compiler error.
+- Change constructor arguments and observe how object state changes.
+- Add another derived class to an inheritance example and examine what it inherits or overrides.
+- Experiment with virtual and non-virtual functions to understand the difference in behaviour.
+
+## Learning note
+
+Avoid treating C++ as only C with different input/output syntax. OOP becomes useful when you understand how objects combine state and behaviour, how access is controlled, and how relationships between classes are represented.
+
 ---
 
-## 🎯 How to Get the Most Out of It
-
-- **Draw the objects.** OOP becomes far clearer when you sketch what's stored where and who can access it.
-- **Break encapsulation on purpose.** Try accessing a `private` member from outside and read the error. That error *is* the lesson.
-- **Add a class of your own** to an existing hierarchy and see what you're forced to implement.
-
----
-
-## 💡 A Note for Beginners
-
-If you're coming straight from C, resist the urge to write C++ as "C with `cout`." The value of this language is in structure — classes, inheritance, polymorphism — not just nicer input and output. Start with the class-based files rather than treating this as a syntax upgrade.
-
----
-
-[← Back to main repository](../README.md)
+[Back to the repository overview](../README.md)
