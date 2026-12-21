@@ -1,134 +1,72 @@
-# 💻 Programming-Languages
+# Programming-Languages
 
-A growing, beginner-friendly collection of code across multiple programming languages — written to help anyone new to coding see how each language actually works, feature by feature.
+A personal learning repository for programming languages and web development. It brings together the examples, exercises, and small projects I write while studying programming concepts and learning how different technologies work.
+
+The repository is intended to be a practical record of progress: each folder has a specific focus, and its README explains the material currently available and how to work through it.
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat&logo=gnubash&logoColor=white)
+![8086 Assembly](https://img.shields.io/badge/8086%20Assembly-6E4C13?style=flat)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
 ![Status](https://img.shields.io/badge/status-ongoing-yellow)
 
 ---
 
-## 📖 Table of Contents
+## Contents
 
-- [About](#-about)
-- [Languages](#-languages)
-- [Repository Structure](#-repository-structure)
-- [Who This Is For](#-who-this-is-for)
-- [How to Use](#-how-to-use)
-- [Roadmap](#-roadmap)
-- [Contributing & Feedback](#-contributing--feedback)
-- [Connect](#-connect)
-
----
-
-## 📌 About
-
-**Programming-Languages** is one central place for my code across every language I work with. Each language lives in its own folder with its own README, and the programs inside are ordered so that they build on one another — the earliest files assume nothing, and later ones layer on new features as you go.
-
-The idea is simple: instead of scattered snippets, this repo gives a beginner a readable path through a language. Read the files in order and you're effectively walking through the language's features one at a time.
-
-Different languages here serve different purposes:
-
-- **C** — the foundation. Basics, fundamentals, and core programming logic, built out in full.
-- **C++** — a light pass on OOP syntax, but the real focus is competitive programming: STL, algorithmic patterns, and problem-solving tools.
-- **Java** — object-oriented programming taken seriously, on a path that also builds toward Android development.
-- **Assembly** — the lowest level here: 8086 assembly, stripped of every abstraction the higher-level languages provide.
-- **Others** — each added with its own focus as I learn and use them.
-
----
-
-## 🗂️ Languages
-
-| Language | Focus | Folder |
+| Folder | Current focus | What you will find |
 |---|---|---|
-| ![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c&logoColor=white) | Fundamentals & core programming logic | [`/C`](./C) |
-| ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) | OOP basics, competitive programming & STL | [`/C++`](./C++) |
-| ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white) | OOP in depth, building toward Android | [`/Java`](./Java) |
-| ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | Scripting & problem solving | [`/Python`](./Python) |
-| ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Web behaviour & logic | [`/JavaScript`](./JavaScript) |
-| ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white) | Server-side scripting | [`/PHP`](./PHP) |
-| ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat&logo=dart&logoColor=white) | App-oriented programming | [`/Dart`](./Dart) |
-| ![Assembly](https://img.shields.io/badge/-Assembly-6E4C13?style=flat&logo=gnubash&logoColor=white) | Low-level 8086 programming | [`/Assembly`](./Assembly) |
+| [`C/`](./C) | Programming fundamentals | 216 numbered exercises, from basic input/output through pointers, structures, files, and dynamic memory allocation. |
+| [`C++/`](./C++) | Object-oriented programming | Standalone examples covering classes, objects, constructors, access control, inheritance, and polymorphism. |
+| [`Java/`](./Java) | Java fundamentals and beyond | 93 examples covering core syntax, OOP, collections, generics, streams, concurrency, files, networking, JDBC, and modern Java features. |
+| [`Assembly/`](./Assembly) | 8086 Assembly | 21 MASM/TASM-style DOS programs exploring registers, arithmetic, branching, loops, arrays, strings, bitwise operations, and the stack. |
+| [`Web-Development/`](./Web-Development) | HTML and CSS | A growing collection of course exercises and practice projects as I begin learning web development. |
 
-Each folder has its own README explaining what that language covers here and how its files are organised.
+Each folder has its own README with a more detailed topic guide and instructions for running the examples.
 
 ---
 
-## 📁 Repository Structure
+## Repository structure
 
 ```text
 Programming-Languages/
 │
-├── C/              → Fundamentals, numbered in learning order
-├── C++/            → Light OOP syntax + competitive programming & STL
-├── Java/           → Object-oriented programming, building toward Android
-├── Python/         → Scripting & problem solving
-├── JavaScript/     → Web-facing logic
-├── PHP/            → Server-side scripting
-├── Dart/           → App-oriented programming
-├── Assembly/       → Low-level 8086 assembly
+├── Assembly/          # 8086 Assembly practice programs
+├── C/                 # Numbered C fundamentals exercises
+├── C++/               # C++ object-oriented programming examples
+├── Java/              # Java examples, from fundamentals to advanced topics
+├── Web-Development/   # HTML and CSS exercises and projects
 │
-└── README.md       → You are here
+├── LICENSE
+└── README.md
 ```
 
-Every language folder contains its own `README.md` with details specific to that language.
+The contents of each folder will expand as I continue learning. The structure and topics listed here describe the material currently in the repository, not a claim that every planned topic is already complete.
 
 ---
 
-## 👥 Who This Is For
+## How to use this repository
 
-- **Complete beginners** who want a readable, ordered path into a language rather than scattered tutorials.
-- **Students** revising fundamentals before an exam or lab.
-- **Anyone switching languages** who wants to see familiar concepts expressed in unfamiliar syntax.
+1. Choose the language or topic you want to explore.
+2. Read the README inside that folder before opening the source files.
+3. Follow the suggested order where one is provided. The numbering or filename prefixes indicate the intended progression in some folders.
+4. Compile or run examples individually, using the instructions in the relevant folder.
+5. Experiment with the code: change inputs, test edge cases, and try implementing the same idea yourself.
 
-No prior setup knowledge is assumed. If you can open a file and run a compiler, you can use this repo.
+These are learning examples, so some programs are intentionally small and focused on one concept. They are not presented as production-ready applications.
 
----
+## Learning approach
 
-## 🖥️ How to Use
+I use this repository to keep my practice organised and make my progress visible. My goal is to understand the concepts behind each example—not just get a program to run. As I learn, I revisit earlier code, improve it, and add new exercises or projects.
 
-Clone the repository:
+## Feedback
 
-```bash
-git clone https://github.com/Md-Manam-Khan/Programming-Languages.git
-cd Programming-Languages
-```
+This is primarily a personal learning repository. Suggestions, corrections, and constructive feedback are welcome through GitHub Issues.
 
-Then:
+## Connect
 
-1. **Pick a language folder** based on what you want to learn.
-2. **Read that folder's README** first — it explains how the files are ordered.
-3. **Go through the files in order.** Each one introduces something new while reusing what came before.
-4. **Run them, break them, change them.** Reading code teaches less than editing it and seeing what happens.
+Maintained by **Md. Manam Khan** — [GitHub profile](https://github.com/Md-Manam-Khan).
 
----
-
-## 🚀 Roadmap
-
-This repository is actively growing. Files are added as I learn and write them, so:
-
-- Folders that are currently light will fill up over time.
-- Empty folders are placeholders for languages already planned.
-- The ordering within each language may extend further as more advanced topics are covered.
-
-Nothing here is meant to be "final" — it's a living collection.
-
----
-
-## 🤝 Contributing & Feedback
-
-This is a personal learning repository, but if you're a beginner using it and something is unclear, that's useful to know. Open an issue and say what confused you — that feedback directly shapes how future files are written.
-
----
-
-## 🔗 Connect
-
-Built and maintained by **Md. Manam Khan** — [GitHub profile](https://github.com/Md-Manam-Khan).
-
-If this repo helped you get started, a ⭐ goes a long way.
+If you find the examples useful, you can leave a ⭐ on the repository.
