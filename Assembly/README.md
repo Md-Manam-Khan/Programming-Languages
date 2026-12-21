@@ -1,15 +1,42 @@
-# 8086 Assembly Learning Collection
+# 8086 Assembly
 
-This folder contains standalone **8086 Assembly** examples written in **MASM/TASM-style syntax** for DOS. The programs use DOS `INT 21H` services and are intended for learning registers, memory, arithmetic, branching, loops, arrays, strings, and the stack.
+A collection of **21 standalone 8086 Assembly programs** written in MASM/TASM-style syntax for DOS. These examples are intended to make low-level programming concepts easier to explore by working directly with registers, memory, instructions, and DOS services.
 
-> **Architecture matters:** these files are 16-bit 8086 DOS programs. They are not NASM x86-64 Linux programs and will not run directly in a modern Windows/Linux terminal.
+> **Target environment:** These are 16-bit 8086 DOS programs. They are not NASM x86-64 Linux programs and will not run directly in a modern Windows or Linux terminal.
+
+## What this folder covers
+
+- Basic program structure and DOS input/output
+- Register-to-register data movement
+- Integer arithmetic and comparisons
+- Conditional jumps and loops
+- Arrays and linear searching
+- String length, reversal, and palindrome checks
+- Bitwise operations
+- Stack operations and procedures
+
+## Learning order
+
+The filenames are numbered in the suggested order. Work through them from `01` to `21`:
+
+| Files | Concepts |
+|---|---|
+| `01`–`02` | Hello World; reading and echoing a character |
+| `03`–`06` | Addition, subtraction, multiplication, and division |
+| `07`–`09` | Even/odd, sign checking, and finding the largest of three values |
+| `10`–`11` | Summation and factorial using loops |
+| `12`–`15` | Array sum, maximum, linear search, and reversal |
+| `16`–`19` | String length, reversal, palindrome checking, and counting even/odd array values |
+| `20`–`21` | Bitwise operations and stack push/pop |
 
 ## Requirements
 
-- An 8086-compatible assembler such as MASM or TASM
-- DOSBox (or another DOS environment) to run the resulting DOS executable
+You will need:
 
-A typical MASM workflow inside DOS is:
+- An 8086-compatible assembler, such as MASM or TASM
+- A DOS environment or emulator, such as DOSBox, in which to run the assembled program
+
+A typical MASM workflow from a DOS environment is:
 
 ```text
 masm 03_Add_Two_Numbers.asm;
@@ -17,7 +44,7 @@ link 03_Add_Two_Numbers.obj;
 03_Add_Two_Numbers.exe
 ```
 
-The exact commands can differ by MASM/TASM version. If using TASM, the equivalent assemble/link commands are commonly:
+A common TASM workflow is:
 
 ```text
 tasm 03_Add_Two_Numbers.asm
@@ -25,51 +52,40 @@ tlink 03_Add_Two_Numbers.obj
 03_Add_Two_Numbers.exe
 ```
 
-## Learning path
+The exact commands and prompts may vary by assembler version and DOS setup.
 
-Read and run the files in roughly this order:
+## Instructions and concepts to notice
 
-1. **Output and input:** `01_Hello_World`, `02_Read_And_Echo_Character`
-2. **Arithmetic:** `03_Add_Two_Numbers` through `06_Divide_Two_Numbers`
-3. **Conditions:** `07_Even_Or_Odd` through `09_Largest_Of_Three`
-4. **Loops and arrays:** `10_Sum_From_1_To_N`, `11_Factorial`, `12_Array_Sum` through `14_Linear_Search`
-5. **Strings and stack:** `15_Reverse_Array` through `19_Count_Even_And_Odd_Array_Values`
-6. **Bitwise and stack fundamentals:** `20_Bitwise_Operations`, `21_Stack_Push_And_Pop`
-
-## Important concepts
-
-| Concept | Instructions / features to notice |
+| Concept | Instructions or features |
 |---|---|
-| Copy data | `MOV`, `LEA` |
+| Data movement | `MOV`, `LEA` |
 | Arithmetic | `ADD`, `ADC`, `SUB`, `MUL`, `DIV`, `INC`, `DEC` |
-| Compare and branch | `CMP`, `JE`, `JNE`, `JL`, `JAE` |
+| Comparisons and branching | `CMP`, `JE`, `JNE`, `JL`, `JAE` |
 | Loops | `CX`, `LOOP`, conditional jumps |
 | Arrays and strings | `SI`, `DI`, indexed memory operands |
-| Stack | `PUSH`, `POP`, `CALL`, `RET` |
-| Bitwise operations | `AND`, `OR`, `XOR`, `NOT`, `TEST` |
-| DOS services | `INT 21H`, functions `01H`, `02H`, `09H`, `4CH` |
+| Procedures and stack | `CALL`, `RET`, `PUSH`, `POP` |
+| Bitwise logic | `AND`, `OR`, `XOR`, `NOT`, `TEST` |
+| DOS services | `INT 21H`, including functions `01H`, `02H`, `09H`, and `4CH` |
 
-## Notes and limitations
+## Notes
 
-- Each `.asm` file is a **standalone program**. Assemble and run one at a time.
-- Most examples use fixed values in the data segment so beginners can focus on assembly instructions before adding keyboard input.
-- `PRINT_NUM` is a small procedure included in the arithmetic examples that need to display a multi-digit unsigned decimal value.
-- The factorial example is safe for `N <= 8` with a 16-bit result. Larger values overflow.
-- The array-reversal example displays single-digit values to keep the output routine short.
-- The string examples use fixed-length or zero-terminated strings as described in their comments.
-- The bitwise example stores results in memory for inspection in a debugger; it does not print them.
-- These are teaching examples, not production-grade input-validation routines.
+- Each `.asm` file is a **separate program**. Assemble and run one file at a time.
+- Many examples use fixed values declared in the data segment so the focus stays on the instructions being introduced. The input/output example reads a keyboard character.
+- Several arithmetic examples use a small `PRINT_NUM` procedure to display an unsigned multi-digit decimal value.
+- The factorial example is intended for values where the result fits in a 16-bit value; larger results will overflow.
+- The array-reversal example keeps its output simple by displaying single-digit values.
+- The bitwise example stores results for inspection rather than printing every result.
+- These are teaching examples, not production-grade programs with comprehensive input validation.
 
-## How to learn from each program
+## How to study each program
 
-1. Read the comments and identify the input data.
-2. Write down the initial values of the registers used.
-3. Trace each instruction and update your register/memory table.
+1. Read the comments and identify the data and initial register values.
+2. Predict what each instruction will change.
+3. Trace the important registers and memory locations on paper.
 4. Predict the output before running the program.
 5. Change the input values and test boundary cases.
-6. Try rewriting the program without looking at the original.
+6. Try rebuilding the program without looking at the original.
 
 ---
 
-
-Part of the [Programming-Languages](../README.md) repository.
+[Back to the repository overview](../README.md)
