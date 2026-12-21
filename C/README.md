@@ -1,44 +1,31 @@
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="80" align="right" />
+# C Programming
 
-# C
+A structured collection of **216 standalone C exercises**, numbered from `000` to `215`. The examples begin with basic input/output and gradually introduce the core building blocks of procedural programming, then move into pointers, structures, file handling, and dynamic memory allocation.
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Level](https://img.shields.io/badge/level-beginner%20friendly-brightgreen)
+![Exercises](https://img.shields.io/badge/exercises-216-blue)
 ![Status](https://img.shields.io/badge/status-ongoing-yellow)
 
-The foundation of this repository. C is where the fundamentals live — the concepts that every other language in this repo assumes you already understand.
+## What this folder covers
 
----
-
-## 📌 What This Folder Covers
-
-This is the most complete section here, and it's built as a ground-up path through the language. Starting from a first program that does nothing but print, the files move step by step through:
-
-- Input, output, and variables
+- Basic syntax, variables, input, and output
 - Operators and expressions
-- Conditional logic and decision making
-- Loops and pattern building
-- Number theory and digit manipulation
-- Arrays and array algorithms
-- Searching and sorting
-- Matrices and two-dimensional data
+- Conditions and decision-making
+- Loops and pattern printing
+- Number and digit manipulation
+- Arrays, searching, and sorting
+- Matrices and two-dimensional arrays
 - Strings and character handling
-- Functions, parameters, and return values
+- Functions and parameter passing
 - Recursion
 - Pointers and pointer arithmetic
 - Structures
 - File handling
 - Dynamic memory allocation
 
-Each topic builds directly on the last. Nothing appears before the concepts it depends on.
+## File order
 
-216 programs in total, numbered `000` through `215`.
-
----
-
-## 🔢 How the Files Are Ordered
-
-Every file is prefixed with a three-digit number:
+Every source file starts with a three-digit prefix:
 
 ```text
 000_...
@@ -46,65 +33,69 @@ Every file is prefixed with a three-digit number:
 002_...
 ```
 
-**That number is the learning order — not a difficulty rating.** Read from the lowest number upward and you'll encounter each feature of the language roughly when you're ready for it. Jumping into the middle is fine if you already know the basics, but the numbering exists so beginners never have to guess what comes next.
+The number represents the **suggested learning order**, not a difficulty rating. Start at `000` and move forward if you are using this folder as a beginner's progression. You can also jump to a specific topic when revising.
 
-Filenames describe what the program does, so you can also scan the folder to find a specific topic.
+## Topic map
 
----
-
-## 🗺️ Topic Map
-
-| Range | Topic |
+| File range | Main topics |
 |---|---|
-| `000`–`005` | Basics: I/O, variables, swapping |
-| `006`–`007` | Physics/math one-liners (kinematics, temperature conversion) |
-| `008`–`029` | Conditionals, loops, pattern printing |
-| `030`–`037` | Number theory (primes, GCD/LCM, Armstrong numbers) |
-| `038`–`045` | More loop-based number problems |
-| `046`–`066` | Arrays: search, sort, manipulation |
-| `067`–`079` | Matrices |
+| `000`–`005` | First programs, input/output, variables, operators, and swapping values |
+| `006`–`007` | Basic mathematical applications: acceleration and temperature conversion |
+| `008`–`029` | Conditions, loops, and pattern printing |
+| `030`–`037` | Number and digit problems, prime numbers, GCD, LCM, and Armstrong numbers |
+| `038`–`045` | Additional loop-based exercises and number sequences |
+| `046`–`066` | Arrays, searching, sorting, and array manipulation |
+| `067`–`079` | Matrices and two-dimensional arrays |
 | `080`–`101` | Strings and character handling |
-| `102`–`122` | Functions (declaration, parameters, return values) |
-| `123`–`142` | Functions applied to arrays, matrices, strings, and menus |
-| `143`–`160` | Recursion |
-| `161`–`177` | Pointers |
-| `178`–`189` | Structures |
-| `190`–`203` | File handling |
-| `204`–`215` | Dynamic memory allocation |
+| `102`–`122` | Function fundamentals, parameters, and return values |
+| `123`–`142` | Functions applied to arrays, matrices, strings, and menu-driven programs |
+| `143`–`160` | Recursion, including numeric, array, and string examples |
+| `161`–`177` | Pointers, pointer arithmetic, and pointer-based array/string operations |
+| `178`–`189` | Structures and working with structured records |
+| `190`–`203` | File creation, reading, writing, searching, and record operations |
+| `204`–`215` | Dynamic memory allocation with `malloc`, `calloc`, `realloc`, and `free` |
 
----
+## Requirements and compilation
 
-## 🖥️ Running the Code
+You need a C compiler such as GCC or Clang.
 
-You'll need a C compiler (GCC is the common choice). To compile and run any file:
+**Note about the file extension:** the source files currently use an uppercase `.C` extension. GCC and some other compiler toolchains may interpret `.C` as C++, so the commands below explicitly tell the compiler to treat the input as C.
+
+On Linux or macOS:
 
 ```bash
-gcc filename.c -o program
+gcc -x c "000_HelloWorld.C" -o program
 ./program
 ```
 
-On Windows:
+On Windows (with GCC installed):
 
-```bash
-gcc filename.c -o program.exe
-program.exe
+```powershell
+gcc -x c "000_HelloWorld.C" -o program.exe
+.\program.exe
 ```
 
+Compile and run one exercise at a time. The filenames may contain different topic names, so replace `000_HelloWorld.C` with the file you want to run.
+
+If the files are renamed from `.C` to `.c`, the explicit `-x c` option is no longer necessary:
+
+```bash
+gcc "000_HelloWorld.c" -o program
+```
+
+## How to use the exercises
+
+1. Read the source and identify the concept being demonstrated.
+2. Predict the output before compiling the program.
+3. Run it with the original input.
+4. Modify the values, conditions, or loop boundaries and observe the result.
+5. Test edge cases, including zero, negative values, single-element arrays, and boundary indices where relevant.
+6. Recreate the solution yourself after you understand it.
+
+## Learning note
+
+When a later program feels confusing, revisit the earlier examples that introduce its prerequisites. C makes details such as memory, array boundaries, and pointer behaviour visible, so take time to understand what each operation actually does.
+
 ---
 
-## 🎯 How to Get the Most Out of It
-
-1. **Read before you run.** Try to predict what the output will be.
-2. **Then run it** and see whether you were right.
-3. **Change something and break it.** Modify a condition, shift a loop boundary, remove a line. The error messages teach as much as the working code.
-4. **Rewrite it from memory** a day later. That's the step most people skip, and it's the one that makes it stick.
-
----
-
-## 💡 A Note for Beginners
-
-If a file confuses you, the answer is usually in an earlier-numbered one. Go back, not forward — C rewards patience with the basics far more than it rewards rushing ahead.
-
----
-
-[← Back to main repository](../README.md)
+[Back to the repository overview](../README.md)
