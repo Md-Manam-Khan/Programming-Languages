@@ -1,9 +1,9 @@
 # Web Development
 
-This folder is where I am beginning my hands-on journey into web development, starting with **HTML and CSS**. I am following the six-hour HTML and CSS course by **SuperSimpleDev** and completing the exercises and projects introduced throughout the lessons.
+This folder is where I am beginning my hands-on journey into web development, starting with **HTML and CSS**. I am following the "Become a Fullstack Developer from Scratch – Full Beginner’s Tutorial" course by **freeCodeCamp.org** and completing the exercises and projects introduced throughout the lessons.
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=orange)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=blue)
 ![Status](https://img.shields.io/badge/status-learning%20in%20progress-yellow)
 
 ## Current learning focus
@@ -20,7 +20,7 @@ The exact topics and projects in this folder will grow as I progress through the
 
 ## Learning resource
 
-- **Course:** SuperSimpleDev's six-hour HTML and CSS course
+- **Course:** Become a Fullstack Developer from Scratch – Full Beginner’s Tutorial by freeCodeCamp.org
 - **Practice:** Complete the exercises and projects assigned throughout the lessons, then experiment with the result independently.
 
 The course is the learning resource; the code in this folder is my practice work and implementation of the exercises.
